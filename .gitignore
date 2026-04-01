@@ -1,0 +1,25 @@
+# Derleme çıktıları
+*.o
+*.bin
+*.iso
+*.elf
+*.img
+
+# Build klasörleri
+isodir/
+build/
+
+# IDE / Editör
+.vs/
+.vscode/
+*.sln
+*.vcxproj*
+*.user
+
+# Docker cache
+.docker/
+
+# OS dosyaları
+Thumbs.db
+.DS_Store
+desktop.ini
